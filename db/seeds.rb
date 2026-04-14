@@ -7,3 +7,6 @@
 #   ["Action", "Comedy", "Drama", "Horror"].each do |genre_name|
 #     MovieGenre.find_or_create_by!(name: genre_name)
 #   end
+Book.create!(title: "Slow Productivity", publication_date: Date.new(2024,12,5))
+Book.create!(title: "Isadora Moon", publication_date: Date.new(2010, 12, 22))
+Book.create!(title: "Principito", publication_date: Date.new(1950, 4, 4))
