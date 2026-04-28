@@ -1,0 +1,7 @@
+<%= form_with model: @book do |f| %>
+  <%= f.label :title, "T'itulo" %>
+  <%= f.text_field :title, placeholder: "T'itulo del libro" %>
+  <%= f.label :publication_date, "Fecha de publicaci'on" %>
+  <%= f.date_field :publication_date %>
+  <%= f.submit "Guardar" %>
+<% end %>
